@@ -28,7 +28,9 @@ def main():
     for core in cfg["cores"]:
         repo = core["repo"]
         branch = get(f"{API}/repos/{repo}")["default_branch"]
-        commits = get(f"{API}/repos/{repo}/commits?sha={branch}&path=releases/ss-files.json&per_page=1")
+        # the last commit that changed anything in releases/: a rebuild under the same name changes
+        # only the RBF, not ss-files.json
+        commits = get(f"{API}/repos/{repo}/commits?sha={branch}&path=releases&per_page=1")
         if not commits:  # nothing published yet
             print(f"{repo}: no release")
             continue
