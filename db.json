@@ -41,15 +41,15 @@
       "size": 4019328,
       "url": "https://raw.githubusercontent.com/manfredi90/N64_MiSTer_SS/9207e9e37dfcaf1e9ec5cc0219d78a977417adc1/releases/N64_SS_20261114.rbf"
     },
-    "_Console/NeoGeo_SS_20261114.rbf": {
-      "hash": "ce98d4b4ddb5949e95df8e8b51ea9a8c",
-      "size": 3752960,
-      "url": "https://raw.githubusercontent.com/manfredi90/NeoGeo_MiSTer_SS/31b34f8b2f2d062954ae43ace45fba333cf37efc/releases/NeoGeo_SS_20261114.rbf"
+    "_Console/NeoGeo_SS_20261226.rbf": {
+      "hash": "ea3603665f0712768bae8e6493b383d1",
+      "size": 3775564,
+      "url": "https://raw.githubusercontent.com/manfredi90/NeoGeo_MiSTer_SS/1acaa110cf5946d7447c443b437303689f056205/releases/NeoGeo_SS_20261226.rbf"
     },
-    "_Console/TurboGrafx16_SS_20261214.rbf": {
-      "hash": "aacff331d0cc75a0f3db3006b7216b29",
-      "size": 4396512,
-      "url": "https://raw.githubusercontent.com/manfredi90/TurboGrafx16_MiSTer_SS/099dfbb348e7b06586a8e0fe032bcb8c9d1fdf87/releases/TurboGrafx16_SS_20261214.rbf"
+    "_Console/TurboGrafx16_SS_20261226.rbf": {
+      "hash": "3e74cd05f0f5a1ba1fbbb1416bec8c97",
+      "size": 4392392,
+      "url": "https://raw.githubusercontent.com/manfredi90/TurboGrafx16_MiSTer_SS/0cb9f1ed674e989fd892a544acd5e2c06510f3b4/releases/TurboGrafx16_SS_20261226.rbf"
     }
   },
   "folders": {
@@ -58,6 +58,6 @@
     "Scripts/.megadrive_savestates/maps": {},
     "_Console": {}
   },
-  "timestamp": 1797420170,
+  "timestamp": 1798314613,
   "v": 1
 }
