@@ -4,16 +4,25 @@ releases/ on its default branch: releases/ss-files.json gives the path on the SD
 The timestamp changes only when the set of files does, so the Downloader skips unchanged runs.
 Needs GH_TOKEN (any token that can read public repositories) for the GitHub API.
 """
-import hashlib, json, os, sys, time, urllib.error, urllib.request
+import hashlib, json, os, sys, time, urllib.request
 
 API = "https://api.github.com"
+WAITS = 5, 15, 45, 120  # seconds before each new try, when GitHub is busy or does not answer
 
 
 def get(url, raw=False):
     """API call (JSON), or with raw=True a public download (no token: the redirect goes to another host)."""
     headers = {} if raw else {"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"}
-    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as r:
-        return r.read() if raw else json.load(r)
+    for wait in (*WAITS, None):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=120) as r:
+                return r.read() if raw else json.load(r)
+        except OSError as e:  # HTTPError and URLError too
+            code = getattr(e, "code", None)
+            if wait is None or (code and code < 500 and code != 429):
+                raise
+            print(f"{url}: {e}, again in {wait} s", flush=True)
+            time.sleep(wait)
 
 
 def main():
