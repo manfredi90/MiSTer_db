@@ -5,6 +5,7 @@
     {"repo": "manfredi90/MegaDrive_MiSTer_SS"},
     {"repo": "manfredi90/NeoGeo_MiSTer_SS"},
     {"repo": "manfredi90/N64_MiSTer_SS"},
-    {"repo": "manfredi90/SNES_MiSTer_FX3"}
+    {"repo": "manfredi90/SNES_MiSTer_FX3"},
+    {"repo": "manfredi90/X68000_MiSTer_CRT"}
   ]
 }
