@@ -32,9 +32,9 @@
       "url": "https://raw.githubusercontent.com/manfredi90/MegaDrive_MiSTer_SS/56586db958dc34e1b699179fed5a1328d0df342f/releases/sd/Scripts/megadrive_savestates.sh"
     },
     "_Computer/X68000_CRT_20270101.rbf": {
-      "hash": "c565009552623dee2c1262484778d79e",
-      "size": 4478364,
-      "url": "https://raw.githubusercontent.com/manfredi90/X68000_MiSTer_CRT/f9f546149cf277fda7cf3691edb76ed295654c2c/releases/X68000_CRT_20270101.rbf"
+      "hash": "58cf4ef0817fbec18cfa382f0eb444e6",
+      "size": 4480516,
+      "url": "https://raw.githubusercontent.com/manfredi90/X68000_MiSTer_CRT/236e541ca25161d43a85d8ea0d0baace685ad064/releases/X68000_CRT_20270101.rbf"
     },
     "_Console/MegaDrive_SS_20261216.rbf": {
       "hash": "af8a889261495e2bc02aa16eeee5875c",
@@ -69,6 +69,6 @@
     "_Computer": {},
     "_Console": {}
   },
-  "timestamp": 1798827236,
+  "timestamp": 1798884840,
   "v": 1
 }
